@@ -263,7 +263,7 @@ L.onload = () => { const x=358,y=338,w=491,h=540,c=document.createElement('canva
 const g=c.getContext('2d'); g.drawImage(L,x,y,w,h,0,0,w,h); const d=g.getImageData(0,0,w,h),p=d.data;
 for(let i=0;i<p.length;i+=4){const k=p[i]-p[i+2]; p[i+3]=(k>40&&p[i+2]<200)?Math.min(255,(k-40)*4):0}
 g.putImageData(d,0,0); const u=c.toDataURL(); document.querySelectorAll('img.leon').forEach(m=>m.src=u); document.querySelector('link[rel=icon]').href=u; };
-L.src = 'Logotipo_Rames_com_Le%C3%A3o_Dourado.png';
+L.src = 'Logotipo%20Rames%20com%20Le%C3%A3o%20Dourado.png';
 document.getElementById('ano').textContent = new Date().getFullYear();
 // Servicios
 const SERV = [
