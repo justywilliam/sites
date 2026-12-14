@@ -88,6 +88,8 @@
     'Ej.: Alicante centro': ['z. B.: Alicante Zentrum', 'Ex. : Alicante centre', 'E.g.: Alicante centre'],
     'Cambiar entre fondo negro y blanco': ['Zwischen schwarzem und weißem Hintergrund wechseln', 'Basculer entre fond noir et fond blanc', 'Switch between black and white background'],
     'Fondo negro / blanco': ['Schwarzer / weißer Hintergrund', 'Fond noir / blanc', 'Black / white background'],
+    'Pedir presupuesto': ['Angebot anfordern', 'Demander un devis', 'Get a quote'],
+    'Cerrar': ['Schließen', 'Fermer', 'Close'],
     'Escribir por WhatsApp ': ['Per WhatsApp schreiben', 'Écrire sur WhatsApp', 'Message on WhatsApp']
   };
   const IDX = { de: 0, fr: 1, en: 2 };
