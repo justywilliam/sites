@@ -1,0 +1,212 @@
+/* Rames: selector de idioma con banderas (es, de, fr, en) */
+(function () {
+  const LANGS = [
+    ['es', 'Español'], ['de', 'Deutsch'], ['fr', 'Français'], ['en', 'English']
+  ];
+  let fid = 0;
+  const flag = code => {
+    const id = 'uk' + (fid++);
+    const f = {
+      es: '<rect width="60" height="40" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/>',
+      de: '<rect width="60" height="40" fill="#000"/><rect y="13.33" width="60" height="13.34" fill="#DD0000"/><rect y="26.67" width="60" height="13.33" fill="#FFCE00"/>',
+      fr: '<rect width="60" height="40" fill="#fff"/><rect width="20" height="40" fill="#002654"/><rect x="40" width="20" height="40" fill="#CE1126"/>',
+      en: '<clipPath id="' + id + '"><path d="M30,20h30v20zv20h-30zh-30v-20zv-20h30z"/></clipPath><rect width="60" height="40" fill="#012169"/><path d="M0,0L60,40M60,0L0,40" stroke="#fff" stroke-width="8"/><path d="M0,0L60,40M60,0L0,40" clip-path="url(#' + id + ')" stroke="#C8102E" stroke-width="5"/><path d="M30,0v40M0,20h60" stroke="#fff" stroke-width="12"/><path d="M30,0v40M0,20h60" stroke="#C8102E" stroke-width="7"/>'
+    }[code];
+    return '<svg class="flag" viewBox="0 0 60 40" aria-hidden="true">' + f + '</svg>';
+  };
+
+  // Traducciones: texto original en español -> [alemán, francés, inglés]
+  const T = {
+    'Inicio': ['Start', 'Accueil', 'Home'],
+    'Servicios': ['Leistungen', 'Services', 'Services'],
+    'Antes y después': ['Vorher und nachher', 'Avant et après', 'Before and after'],
+    'Opiniones': ['Bewertungen', 'Avis', 'Reviews'],
+    'Contacto': ['Kontakt', 'Contact', 'Contact'],
+    'Pinturas y Reformas': ['Malerarbeiten & Renovierungen', 'Peinture & Rénovation', 'Painting & Renovations'],
+    'Pinturas y reformas en Alicante': ['Malerarbeiten und Renovierungen in Alicante', 'Peinture et rénovation à Alicante', 'Painting and renovations in Alicante'],
+    'Tu casa,': ['Ihr Zuhause,', 'Votre maison,', 'Your home,'],
+    'como nueva.': ['wie neu.', 'comme neuve.', 'like new.'],
+    'Pintamos y reformamos tu piso, casa o local. Trabajo limpio, precio claro y trato directo.': ['Wir streichen und renovieren Ihre Wohnung, Ihr Haus oder Ihr Geschäft. Saubere Arbeit, klare Preise und direkter Kontakt.', 'Nous peignons et rénovons votre appartement, votre maison ou votre local. Travail propre, prix clair et contact direct.', 'We paint and renovate your flat, house or business premises. Clean work, clear prices and direct contact.'],
+    'Pide presupuesto gratis': ['Kostenloses Angebot anfordern', 'Demander un devis gratuit', 'Get a free quote'],
+    'Ver trabajos': ['Arbeiten ansehen', 'Voir nos travaux', 'See our work'],
+    'Presupuesto sin compromiso': ['Unverbindliches Angebot', 'Devis sans engagement', 'No-obligation quote'],
+    'Alicante y alrededores': ['Alicante und Umgebung', 'Alicante et ses environs', 'Alicante and surrounding areas'],
+    'Respuesta rápida por WhatsApp': ['Schnelle Antwort per WhatsApp', 'Réponse rapide sur WhatsApp', 'Quick reply on WhatsApp'],
+    'Lo que hacemos': ['Was wir machen', 'Ce que nous faisons', 'What we do'],
+    'Consultar': ['Anfragen', 'Nous consulter', 'Ask us'],
+    'Pintura interior': ['Innenanstrich', 'Peinture intérieure', 'Interior painting'],
+    'Paredes y techos con acabado limpio.': ['Wände und Decken mit sauberem Finish.', 'Murs et plafonds avec une finition soignée.', 'Walls and ceilings with a clean finish.'],
+    'Fachadas y exteriores': ['Fassaden und Außenbereiche', 'Façades et extérieurs', 'Façades and exteriors'],
+    'Pintura de fachadas, muros y terrazas.': ['Anstrich von Fassaden, Mauern und Terrassen.', 'Peinture de façades, murs et terrasses.', 'Painting of façades, walls and terraces.'],
+    'Cocinas': ['Küchen', 'Cuisines', 'Kitchens'],
+    'Reforma completa o cambio de muebles y encimera.': ['Komplettrenovierung oder neue Schränke und Arbeitsplatte.', 'Rénovation complète ou nouveaux meubles et plan de travail.', 'Full renovation or new units and worktop.'],
+    'Baños': ['Bäder', 'Salles de bain', 'Bathrooms'],
+    'Plato de ducha, alicatado y muebles nuevos.': ['Duschwanne, Fliesen und neue Möbel.', 'Receveur de douche, carrelage et meubles neufs.', 'Shower tray, tiling and new furniture.'],
+    'Reformas integrales': ['Komplettsanierungen', 'Rénovations complètes', 'Full renovations'],
+    'Pisos y casas, de principio a fin.': ['Wohnungen und Häuser, von Anfang bis Ende.', 'Appartements et maisons, du début à la fin.', 'Flats and houses, from start to finish.'],
+    'Salones y dormitorios': ['Wohn- und Schlafzimmer', 'Salons et chambres', 'Living rooms and bedrooms'],
+    'Suelos, techos, puertas y pintura.': ['Böden, Decken, Türen und Anstrich.', 'Sols, plafonds, portes et peinture.', 'Floors, ceilings, doors and painting.'],
+    'Mueve la barra y compara': ['Schieben Sie den Regler und vergleichen Sie', 'Déplacez la barre et comparez', 'Move the slider and compare'],
+    'Antes': ['Vorher', 'Avant', 'Before'],
+    'Después': ['Nachher', 'Après', 'After'],
+    'Cocina': ['Küche', 'Cuisine', 'Kitchen'],
+    'Reforma completa de cocina': ['Komplette Küchenrenovierung', 'Rénovation complète de cuisine', 'Complete kitchen renovation'],
+    'Salón': ['Wohnzimmer', 'Salon', 'Living room'],
+    'Salón renovado con pintura y techos nuevos': ['Renoviertes Wohnzimmer mit neuem Anstrich und neuen Decken', 'Salon rénové avec peinture et plafonds neufs', 'Living room renovated with new paint and ceilings'],
+    'Reforma integral': ['Komplettsanierung', 'Rénovation complète', 'Full renovation'],
+    'Vivienda reformada de arriba abajo': ['Von oben bis unten renovierte Wohnung', 'Logement rénové de fond en comble', 'Home renovated from top to bottom'],
+    'Fotos de ejemplo. Se sustituirán por trabajos reales de Rames.': ['Beispielfotos. Sie werden durch echte Arbeiten von Rames ersetzt.', 'Photos d’exemple. Elles seront remplacées par de vrais travaux de Rames.', 'Sample photos. They will be replaced with real Rames projects.'],
+    'Así de fácil': ['So einfach geht’s', 'C’est simple', 'It’s that easy'],
+    'Cómo trabajamos': ['So arbeiten wir', 'Comment nous travaillons', 'How we work'],
+    'Escríbenos': ['Schreiben Sie uns', 'Écrivez-nous', 'Message us'],
+    'Mándanos por WhatsApp qué quieres hacer y, si puedes, unas fotos.': ['Schicken Sie uns per WhatsApp, was Sie vorhaben, und wenn möglich ein paar Fotos.', 'Envoyez-nous sur WhatsApp ce que vous souhaitez faire et, si possible, quelques photos.', 'Tell us on WhatsApp what you want done and, if you can, send a few photos.'],
+    'Presupuesto gratis': ['Kostenloses Angebot', 'Devis gratuit', 'Free quote'],
+    'Vamos a verlo y te damos un precio cerrado, sin sorpresas.': ['Wir sehen es uns an und nennen Ihnen einen Festpreis, ohne Überraschungen.', 'Nous venons voir et vous donnons un prix ferme, sans surprises.', 'We come to see it and give you a fixed price, with no surprises.'],
+    'Obra terminada': ['Fertige Arbeit', 'Travaux terminés', 'Job done'],
+    'Hacemos el trabajo en el plazo acordado y te lo dejamos limpio.': ['Wir erledigen die Arbeit im vereinbarten Zeitraum und hinterlassen alles sauber.', 'Nous réalisons les travaux dans les délais convenus et laissons tout propre.', 'We finish the work on the agreed date and leave everything clean.'],
+    'Lo que dicen nuestros clientes': ['Was unsere Kunden sagen', 'Ce que disent nos clients', 'What our clients say'],
+    'Aquí va la opinión real de un cliente (por ejemplo, copiada de Google).': ['Hier steht die echte Bewertung eines Kunden (zum Beispiel von Google).', 'Ici, l’avis réel d’un client (par exemple, copié de Google).', 'A real client review goes here (for example, copied from Google).'],
+    'Nombre del cliente': ['Name des Kunden', 'Nom du client', 'Client name'],
+    'Espacio reservado: poner aquí opiniones reales de clientes antes de publicar.': ['Platzhalter: Vor der Veröffentlichung hier echte Kundenbewertungen einfügen.', 'Espace réservé : mettre ici de vrais avis clients avant la publication.', 'Placeholder: add real client reviews here before publishing.'],
+    '¿Hablamos de': ['Sprechen wir über', 'Parlons de', 'Shall we talk about'],
+    'tu obra?': ['Ihr Projekt?', 'votre projet ?', 'your project?'],
+    'Escríbenos por WhatsApp y te respondemos lo antes posible. Trabajamos en Alicante y alrededores.': ['Schreiben Sie uns per WhatsApp und wir antworten so schnell wie möglich. Wir arbeiten in Alicante und Umgebung.', 'Écrivez-nous sur WhatsApp et nous vous répondrons au plus vite. Nous travaillons à Alicante et ses environs.', 'Message us on WhatsApp and we will reply as soon as possible. We work in Alicante and the surrounding areas.'],
+    'Escribir por WhatsApp': ['Per WhatsApp schreiben', 'Écrire sur WhatsApp', 'Message on WhatsApp'],
+    'Tu nombre': ['Ihr Name', 'Votre nom', 'Your name'],
+    '¿Qué necesitas?': ['Was brauchen Sie?', 'De quoi avez-vous besoin ?', 'What do you need?'],
+    'Pintura exterior / fachada': ['Außenanstrich / Fassade', 'Peinture extérieure / façade', 'Exterior painting / façade'],
+    'Reforma de cocina': ['Küchenrenovierung', 'Rénovation de cuisine', 'Kitchen renovation'],
+    'Reforma de baño': ['Badrenovierung', 'Rénovation de salle de bain', 'Bathroom renovation'],
+    'Otro trabajo': ['Andere Arbeit', 'Autre travail', 'Other job'],
+    'Zona': ['Gebiet', 'Zone', 'Area'],
+    'Enviar por WhatsApp': ['Per WhatsApp senden', 'Envoyer sur WhatsApp', 'Send on WhatsApp'],
+    'El': ['Der', 'Le', 'The'],
+    'león': ['Löwe', 'lion', 'lion'],
+    'de Pinturas y Reformas': ['der Malerarbeiten und Renovierungen', 'de la peinture et de la rénovation', 'of painting and renovations'],
+    'Rames Pinturas y Reformas · Fotos de ejemplo: Unsplash': ['Rames Malerarbeiten & Renovierungen · Beispielfotos: Unsplash', 'Rames Peinture & Rénovation · Photos d’exemple : Unsplash', 'Rames Painting & Renovations · Sample photos: Unsplash'],
+    'Ej.: Laura': ['z. B.: Laura', 'Ex. : Laura', 'E.g.: Laura'],
+    'Ej.: Alicante centro': ['z. B.: Alicante Zentrum', 'Ex. : Alicante centre', 'E.g.: Alicante centre'],
+    'Cambiar entre fondo negro y blanco': ['Zwischen schwarzem und weißem Hintergrund wechseln', 'Basculer entre fond noir et fond blanc', 'Switch between black and white background'],
+    'Fondo negro / blanco': ['Schwarzer / weißer Hintergrund', 'Fond noir / blanc', 'Black / white background'],
+    'Escribir por WhatsApp ': ['Per WhatsApp schreiben', 'Écrire sur WhatsApp', 'Message on WhatsApp']
+  };
+  const IDX = { de: 0, fr: 1, en: 2 };
+
+  const PAGE = {
+    es: ['Rames | Pinturas y Reformas en Alicante'],
+    de: ['Rames | Malerarbeiten und Renovierungen in Alicante'],
+    fr: ['Rames | Peinture et rénovation à Alicante'],
+    en: ['Rames | Painting and Renovations in Alicante']
+  };
+
+  // Mensajes de WhatsApp en cada idioma
+  const MSG = {
+    es: 'Hola Rames, he visto vuestra web y quiero pedir un presupuesto.',
+    de: 'Hallo Rames, ich habe Ihre Website gesehen und möchte ein Angebot anfordern.',
+    fr: 'Bonjour Rames, j’ai vu votre site et je voudrais demander un devis.',
+    en: 'Hi Rames, I saw your website and would like to ask for a quote.'
+  };
+  const FORM = {
+    es: (n, s, z) => 'Hola Rames' + (n ? ', soy ' + n : '') + '. Necesito: ' + s + (z ? ' en ' + z : '') + '. ¿Me podéis dar presupuesto?',
+    de: (n, s, z) => 'Hallo Rames' + (n ? ', ich bin ' + n : '') + '. Ich brauche: ' + s + (z ? ' in ' + z : '') + '. Können Sie mir ein Angebot machen?',
+    fr: (n, s, z) => 'Bonjour Rames' + (n ? ', je suis ' + n : '') + '. J’ai besoin de : ' + s + (z ? ' à ' + z : '') + '. Pouvez-vous me faire un devis ?',
+    en: (n, s, z) => 'Hi Rames' + (n ? ', I’m ' + n : '') + '. I need: ' + s + (z ? ' in ' + z : '') + '. Could you give me a quote?'
+  };
+  const TEL = '34643825179';
+  const wa = t => 'https://wa.me/' + TEL + '?text=' + encodeURIComponent(t);
+
+  // Guardar los textos originales en español
+  const nodes = [];
+  const walk = el => {
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => (n.parentNode.closest('script,style,.lang') || !n.nodeValue.trim()) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    let n;
+    while ((n = w.nextNode())) {
+      const key = n.nodeValue.trim();
+      if (T[key]) nodes.push({ n, orig: n.nodeValue, key });
+    }
+  };
+  const attrs = [];
+  const grabAttrs = () => {
+    document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el => {
+      ['placeholder', 'aria-label', 'title'].forEach(a => {
+        const v = el.getAttribute(a);
+        if (v && T[v.trim()]) attrs.push({ el, a, orig: v });
+      });
+    });
+  };
+
+  const apply = lang => {
+    const i = IDX[lang];
+    nodes.forEach(o => {
+      if (lang === 'es') { o.n.nodeValue = o.orig; return; }
+      const lead = o.orig.match(/^\s*/)[0], trail = o.orig.match(/\s*$/)[0];
+      o.n.nodeValue = lead + T[o.key][i] + trail;
+    });
+    attrs.forEach(o => o.el.setAttribute(o.a, lang === 'es' ? o.orig : T[o.orig.trim()][i]));
+    document.documentElement.lang = lang;
+    document.title = PAGE[lang][0];
+    document.querySelectorAll('a.wa').forEach(a => { a.href = wa(MSG[lang]); });
+    const btn = document.querySelector('.lang-btn');
+    if (btn) btn.innerHTML = flag(lang) + '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>';
+    document.querySelectorAll('.lang-menu button').forEach(b => b.setAttribute('aria-current', b.dataset.l === lang));
+    cur = lang;
+  };
+
+  // Estilos del selector
+  const css = document.createElement('style');
+  css.textContent =
+    '.lang{position:relative}' +
+    '.lang-btn{display:flex;align-items:center;gap:4px;height:44px;padding:0 8px 0 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}' +
+    '.flag{width:26px;height:18px;border-radius:3px;display:block;box-shadow:0 0 0 1px rgba(0,0,0,.15)}' +
+    '.chev{width:16px;height:16px}' +
+    '.lang-menu{position:absolute;right:0;top:52px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;display:none;min-width:170px;box-shadow:0 12px 32px rgba(0,0,0,.3);z-index:70}' +
+    '.lang.open .lang-menu{display:block}' +
+    '.lang-menu button{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:500 15px Geist,system-ui,sans-serif;cursor:pointer;min-height:44px;text-align:left}' +
+    '.lang-menu button:hover,.lang-menu button[aria-current=true]{background:var(--bg2)}' +
+    '.lang-menu button[aria-current=true]{color:var(--gold)}' +
+    '@media(max-width:520px){.bar{gap:8px}}';
+  document.head.appendChild(css);
+
+  // Crear el selector junto al botón de tema
+  const box = document.createElement('div');
+  box.className = 'lang';
+  box.innerHTML = '<button class="lang-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Idioma / Language"></button>' +
+    '<div class="lang-menu" role="menu">' + LANGS.map(l => '<button type="button" role="menuitem" data-l="' + l[0] + '">' + flag(l[0]) + l[1] + '</button>').join('') + '</div>';
+  const tema = document.getElementById('tema');
+  tema.parentNode.insertBefore(box, tema);
+  const btn = box.querySelector('.lang-btn');
+  btn.addEventListener('click', e => { e.stopPropagation(); const o = box.classList.toggle('open'); btn.setAttribute('aria-expanded', o); });
+  box.querySelectorAll('.lang-menu button').forEach(b => b.addEventListener('click', () => {
+    apply(b.dataset.l);
+    try { localStorage.setItem('rames-idioma', b.dataset.l); } catch (e) {}
+    box.classList.remove('open'); btn.setAttribute('aria-expanded', false);
+  }));
+  document.addEventListener('click', e => { if (!box.contains(e.target)) { box.classList.remove('open'); btn.setAttribute('aria-expanded', false); } });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') box.classList.remove('open'); });
+
+  // Formulario: mensaje en el idioma elegido
+  let cur = 'es';
+  const form = document.getElementById('form');
+  if (form) form.addEventListener('submit', e => {
+    e.preventDefault(); e.stopImmediatePropagation();
+    const n = document.getElementById('f-nom').value.trim();
+    const sel = document.getElementById('f-serv');
+    const s = sel.options[sel.selectedIndex].text;
+    const z = document.getElementById('f-zona').value.trim();
+    window.open(wa(FORM[cur](n, s, z)), '_blank', 'noopener');
+  }, true);
+
+  // Idioma inicial: el elegido antes, o el del móvil/navegador, o español
+  walk(document.body);
+  grabAttrs();
+  let start = 'es';
+  try { start = localStorage.getItem('rames-idioma') || ''; } catch (e) { start = ''; }
+  if (!start) {
+    const nav = (navigator.language || 'es').slice(0, 2).toLowerCase();
+    start = IDX[nav] !== undefined ? nav : 'es';
+  }
+  if (!LANGS.some(l => l[0] === start)) start = 'es';
+  apply(start);
+})();
