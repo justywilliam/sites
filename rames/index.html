@@ -129,7 +129,16 @@ nav a:hover{color:var(--gold)}
 .sv h3{font-size:23px}
 .sv p{margin:4px 0 0;font-size:15px;color:#e8e2d4}
 @media(max-width:900px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.serv{grid-template-columns:minmax(0,1fr)}.sv{aspect-ratio:16/9}}
+@media(max-width:560px){.serv{grid-template-columns:minmax(0,1fr)}}
+.sv{cursor:zoom-in;display:block;border:0;padding:0;width:100%;font:inherit;text-align:left;background:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.85);display:grid;place-items:center;padding:16px}
+.lb[hidden]{display:none}
+.lb-box{position:relative;width:min(900px,100%);max-height:100%;background:var(--card);color:var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.lb-box img{width:100%;max-height:62vh;object-fit:contain;background:#000}
+.lb-txt{padding:18px 20px 22px}
+.lb-txt h3{font-size:24px}
+.lb-txt p{margin:6px 0 16px;color:var(--muted)}
+.lb-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:28px;line-height:1;cursor:pointer;z-index:2}
 </style>
 <section id="servicios">
 <div class="wrap">
@@ -249,6 +258,7 @@ footer a{color:var(--gold);text-decoration:none}
 .flot svg{width:34px;height:34px;color:#fff}
 @keyframes pulso{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 </style>
+<div class="lb" id="lb" hidden><div class="lb-box"><button type="button" class="lb-x" aria-label="Cerrar">×</button><img id="lb-img" alt=""><div class="lb-txt"><h3 id="lb-t"></h3><p id="lb-d"></p><a class="btn btn-wa wa" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Pedir presupuesto</a></div></div></div>
 <a class="flot wa" href="#" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg></a>
 <script>
 {
@@ -267,16 +277,25 @@ L.src = 'Logotipo%20Rames%20com%20Le%C3%A3o%20Dourado.png';
 document.getElementById('ano').textContent = new Date().getFullYear();
 // Servicios
 const SERV = [
-['Pintura interior', 'Paredes y techos con acabado limpio.', 'photo-1679018179962-06922435f6bc'],
-['Fachadas y exteriores', 'Pintura de fachadas, muros y terrazas.', 'photo-1742900280864-bcc27353ceba'],
+['Pintura interior', 'Paredes y techos con acabado limpio.', 'photo-1511822148790-e7b58ba14c72', 'center 40%'],
+['Fachadas y exteriores', 'Pintura de fachadas, muros y terrazas.', 'photo-1742900280864-bcc27353ceba', '40% 70%'],
 ['Cocinas', 'Reforma completa o cambio de muebles y encimera.', 'photo-1600489000022-c2086d79f9d4'],
 ['Baños', 'Plato de ducha, alicatado y muebles nuevos.', 'photo-1584622650111-993a426fbf0a'],
 ['Reformas integrales', 'Pisos y casas, de principio a fin.', 'photo-1768321902743-9f2134e06b9f'],
 ['Salones y dormitorios', 'Suelos, techos, puertas y pintura.', 'photo-1598928506311-c55ded91a20c']
 ];
-document.getElementById('serv').innerHTML = SERV.map(s =>
-'<a class="sv" href="#contacto"><img loading="lazy" src="' + img(s[2], 700) + '" alt="' + s[0] + '"><div><h3>' + s[0] + '</h3><p>' + s[1] + '</p></div></a>'
+document.getElementById('serv').innerHTML = SERV.map((s, i) =>
+'<button type="button" class="sv" data-i="' + i + '"><img loading="lazy" src="' + img(s[2], 900) + '" alt="' + s[0] + '" style="object-position:' + (s[3] || 'center') + '"><div><h3>' + s[0] + '</h3><p>' + s[1] + '</p></div></button>'
 ).join('');
+// Ver la foto en grande sin mover la página
+const lb = document.getElementById('lb');
+document.getElementById('serv').addEventListener('click', e => { const c = e.target.closest('.sv'); if (!c) return; const s = SERV[c.dataset.i];
+document.getElementById('lb-img').src = img(s[2], 1400); document.getElementById('lb-img').alt = c.querySelector('h3').textContent;
+document.getElementById('lb-t').textContent = c.querySelector('h3').textContent; document.getElementById('lb-d').textContent = c.querySelector('p').textContent;
+lb.hidden = false; document.body.style.overflow = 'hidden'; });
+const cerrar = () => { lb.hidden = true; document.body.style.overflow = ''; };
+lb.addEventListener('click', e => { if (e.target === lb || e.target.closest('.lb-x')) cerrar(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) cerrar(); });
 // Trabajos antes / después
 const TRAB = [
 ['Cocina', 'Reforma completa de cocina', 'photo-1618832515490-e181c4794a45', 'photo-1556911220-bff31c812dba'],
