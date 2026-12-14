@@ -104,6 +104,31 @@
     "“Nos reformaron el baño entero en una semana. Precio cerrado desde el primer día y ni un euro más. Lo dejaron todo impecable.”": ["„Sie haben unser ganzes Bad in einer Woche renoviert. Festpreis vom ersten Tag an und keinen Euro mehr. Alles war tadellos.“", "« Ils ont rénové toute notre salle de bain en une semaine. Prix ferme dès le premier jour, pas un euro de plus. Tout était impeccable. »", "“They renovated our whole bathroom in one week. Fixed price from day one and not a euro more. They left everything spotless.”"],
     "“Pintaron todo el piso mientras estábamos de vacaciones. Rápidos, limpios y muy cuidadosos con los muebles. Repetiremos seguro.”": ["„Sie haben die ganze Wohnung gestrichen, während wir im Urlaub waren. Schnell, sauber und sehr sorgfältig mit den Möbeln. Gerne wieder.“", "« Ils ont peint tout l’appartement pendant nos vacances. Rapides, propres et très soigneux avec les meubles. Nous referons appel à eux. »", "“They painted the whole flat while we were on holiday. Fast, clean and very careful with the furniture. We’ll definitely use them again.”"],
     "“Buscábamos a alguien de confianza para la cocina y acertamos. Cumplieron las fechas y nos mandaban fotos del avance por WhatsApp.”": ["„Wir suchten jemanden Vertrauenswürdigen für die Küche und haben ihn gefunden. Termine eingehalten und Fortschrittsfotos per WhatsApp.“", "« Nous cherchions quelqu’un de confiance pour la cuisine et nous l’avons trouvé. Délais respectés et photos de l’avancement sur WhatsApp. »", "“We were looking for someone we could trust with our kitchen and we found them. They kept to the dates and sent us progress photos on WhatsApp.”"],
+    "Nosotros": ["Über uns", "À propos", "About us"],
+    "Sobre nosotros": ["Über uns", "À propos de nous", "About us"],
+    "Más de 7 años reformando hogares en Alicante": ["Über 7 Jahre Renovierungen in Alicante", "Plus de 7 ans à rénover des logements à Alicante", "Over 7 years renovating homes in Alicante"],
+    "En Rames trabajamos solo con profesionales: pintores y reformistas con oficio, que hacen el trabajo rápido, limpio y bien a la primera.": ["Bei Rames arbeiten wir nur mit Profis: erfahrene Maler und Handwerker, die schnell, sauber und auf Anhieb richtig arbeiten.", "Chez Rames, nous ne travaillons qu’avec des professionnels : des peintres et rénovateurs expérimentés qui travaillent vite, proprement et bien du premier coup.", "At Rames we only work with professionals: skilled painters and renovators who do the job fast, clean and right the first time."],
+    "Por eso cada vez más familias y negocios de Alicante nos confían su casa, y por eso no paramos de crecer.": ["Deshalb vertrauen uns immer mehr Familien und Unternehmen in Alicante ihr Zuhause an – und deshalb wachsen wir stetig.", "C’est pourquoi de plus en plus de familles et d’entreprises d’Alicante nous confient leur maison, et pourquoi nous ne cessons de grandir.", "That’s why more and more families and businesses in Alicante trust us with their homes, and why we keep growing."],
+    "Años de experiencia en el sector": ["Jahre Erfahrung in der Branche", "Années d’expérience dans le secteur", "Years of experience"],
+    "Precio cerrado antes de empezar": ["Festpreis vor Arbeitsbeginn", "Prix ferme avant de commencer", "Fixed price before we start"],
+    "Trato directo, sin intermediarios": ["Direkter Kontakt, ohne Vermittler", "Contact direct, sans intermédiaires", "Direct contact, no middlemen"],
+    "Hablar por WhatsApp": ["Per WhatsApp schreiben", "Discuter sur WhatsApp", "Chat on WhatsApp"],
+    "Llamar": ["Anrufen", "Appeler", "Call"],
+    "Llamar ahora": ["Jetzt anrufen", "Appeler maintenant", "Call now"],
+    "Escríbenos o llámanos": ["Schreiben oder rufen Sie uns an", "Écrivez-nous ou appelez-nous", "Message or call us"],
+    "Por WhatsApp o por teléfono, como prefieras. Mándanos unas fotos y te respondemos rápido.": ["Per WhatsApp oder Telefon, wie Sie möchten. Schicken Sie uns ein paar Fotos und wir antworten schnell.", "Sur WhatsApp ou par téléphone, comme vous préférez. Envoyez-nous quelques photos et nous répondons vite.", "On WhatsApp or by phone, whatever suits you. Send us a few photos and we’ll reply fast."],
+    "Presupuesto profesional gratis": ["Kostenloses Profi-Angebot", "Devis professionnel gratuit", "Free professional quote"],
+    "Vamos a verlo y te damos un precio cerrado por escrito. Lo que acordamos es lo que pagas.": ["Wir sehen es uns an und geben Ihnen einen schriftlichen Festpreis. Was wir vereinbaren, ist das, was Sie zahlen.", "Nous venons voir et vous donnons un prix ferme par écrit. Ce que nous convenons, c’est ce que vous payez.", "We come and see it and give you a fixed price in writing. What we agree is what you pay."],
+    "Preguntas frecuentes": ["Häufige Fragen", "Questions fréquentes", "FAQ"],
+    "Resolvemos tus dudas": ["Wir beantworten Ihre Fragen", "Nous répondons à vos questions", "Your questions answered"],
+    "¿Cuánto cuesta el presupuesto?": ["Was kostet das Angebot?", "Combien coûte le devis ?", "How much does the quote cost?"],
+    "Es gratis y sin compromiso. Vamos a verlo y te damos un precio cerrado por escrito.": ["Es ist kostenlos und unverbindlich. Wir sehen es uns an und geben Ihnen einen schriftlichen Festpreis.", "Il est gratuit et sans engagement. Nous venons voir et vous donnons un prix ferme par écrit.", "It’s free and with no obligation. We come and see it and give you a fixed price in writing."],
+    "¿En qué zonas trabajáis?": ["In welchen Gebieten arbeiten Sie?", "Dans quelles zones travaillez-vous ?", "Which areas do you cover?"],
+    "En Alicante ciudad y alrededores: San Vicente del Raspeig, San Juan, El Campello, Mutxamel y Elche.": ["In Alicante und Umgebung: San Vicente del Raspeig, San Juan, El Campello, Mutxamel und Elche.", "À Alicante et ses environs : San Vicente del Raspeig, San Juan, El Campello, Mutxamel et Elche.", "Alicante city and surroundings: San Vicente del Raspeig, San Juan, El Campello, Mutxamel and Elche."],
+    "¿Cuánto tarda una reforma?": ["Wie lange dauert eine Renovierung?", "Combien de temps dure une rénovation ?", "How long does a renovation take?"],
+    "Depende del trabajo: pintar un piso suele llevar pocos días y un baño completo, alrededor de una semana. Te damos la fecha antes de empezar y la cumplimos.": ["Das hängt von der Arbeit ab: Eine Wohnung zu streichen dauert meist wenige Tage, ein komplettes Bad etwa eine Woche. Wir nennen Ihnen den Termin vorher und halten ihn ein.", "Cela dépend des travaux : peindre un appartement prend en général quelques jours, une salle de bain complète environ une semaine. Nous vous donnons la date avant de commencer et nous la respectons.", "It depends on the job: painting a flat usually takes a few days and a full bathroom about a week. We give you the date before we start and we keep it."],
+    "¿Cómo os contacto?": ["Wie erreiche ich Sie?", "Comment vous contacter ?", "How do I contact you?"],
+    "Por WhatsApp o por teléfono al 643 825 179. Es la forma más rápida y práctica: nos mandas unas fotos y te respondemos enseguida.": ["Per WhatsApp oder telefonisch unter 643 825 179. Das ist der schnellste und praktischste Weg: Schicken Sie uns ein paar Fotos und wir antworten sofort.", "Sur WhatsApp ou par téléphone au 643 825 179. C’est le moyen le plus rapide et pratique : envoyez-nous quelques photos et nous répondons tout de suite.", "On WhatsApp or by phone on 643 825 179. It’s the fastest, most practical way: send us a few photos and we’ll reply right away."],
     'Pedir presupuesto': ['Angebot anfordern', 'Demander un devis', 'Get a quote'],
     'Cerrar': ['Schließen', 'Fermer', 'Close'],
     'Escribir por WhatsApp ': ['Per WhatsApp schreiben', 'Écrire sur WhatsApp', 'Message on WhatsApp']
@@ -111,10 +136,10 @@
   const IDX = { de: 0, fr: 1, en: 2 };
 
   const PAGE = {
-    es: ['Rames | Pinturas y Reformas en Alicante'],
-    de: ['Rames | Malerarbeiten und Renovierungen in Alicante'],
-    fr: ['Rames | Peinture et rénovation à Alicante'],
-    en: ['Rames | Painting and Renovations in Alicante']
+    es: ['Pintores y Reformas en Alicante | Rames · Presupuesto gratis'],
+    de: ['Maler und Renovierungen in Alicante | Rames'],
+    fr: ['Peintres et rénovation à Alicante | Rames'],
+    en: ['Painters and Renovations in Alicante | Rames']
   };
 
   // Mensajes de WhatsApp en cada idioma
