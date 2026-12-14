@@ -308,7 +308,7 @@ nav a,.logo small{white-space:nowrap}
 </div>
 <div class="wrap zona">
 <h3>Trabajamos en toda esta zona</h3>
-<p>Alicante y alrededores, unos 25 km a la redonda.</p>
+<p>Alicante y alrededores, hasta Elche.</p>
 <div id="mapa" role="region" aria-label="Mapa de la zona de servicio de Rames en Alicante"></div>
 </div>
 </section>
@@ -447,7 +447,7 @@ const el = document.getElementById('mapa');
 if (el && window.L) {
 const m = L.map(el, { scrollWheelZoom: false, zoomControl: true }).setView([38.36, -0.53], 10);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(m);
-L.circle([38.37, -0.53], { radius: 25000, color: '#c9971a', weight: 2, fillColor: '#e6b422', fillOpacity: .15 }).addTo(m);
+L.circle([38.36, -0.54], { radius: 19500, color: '#c9971a', weight: 2, fillColor: '#e6b422', fillOpacity: .15 }).addTo(m);
 [['Alicante',38.3452,-0.4810,'bottom'],['San Vicente del Raspeig',38.3964,-0.5255,'left'],['San Juan',38.4014,-0.4366,'bottom'],['El Campello',38.4286,-0.3972,'right'],['Mutxamel',38.4141,-0.4459,'top'],['Elche',38.2669,-0.6984,'left']].forEach(p => {
 L.circleMarker([p[1], p[2]], { radius: 6, color: '#0b0b0b', weight: 2, fillColor: '#e6b422', fillOpacity: 1 }).addTo(m).bindTooltip(p[0], { permanent: true, direction: p[3], offset: p[3] === 'top' ? [0, -6] : p[3] === 'bottom' ? [0, 6] : p[3] === 'left' ? [-6, 0] : [6, 0], className: 'pueblo' });
 });

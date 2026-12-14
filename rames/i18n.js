@@ -131,7 +131,7 @@
     "Por WhatsApp o por teléfono al 643 825 179. Es la forma más rápida y práctica: nos mandas unas fotos y te respondemos enseguida.": ["Per WhatsApp oder telefonisch unter 643 825 179. Das ist der schnellste und praktischste Weg: Schicken Sie uns ein paar Fotos und wir antworten sofort.", "Sur WhatsApp ou par téléphone au 643 825 179. C’est le moyen le plus rapide et pratique : envoyez-nous quelques photos et nous répondons tout de suite.", "On WhatsApp or by phone on 643 825 179. It’s the fastest, most practical way: send us a few photos and we’ll reply right away."],
     "Creado por": ["Erstellt von", "Créé par", "Created by"],
     "Trabajamos en toda esta zona": ["Wir arbeiten im gesamten Gebiet", "Nous intervenons dans toute cette zone", "We work across this whole area"],
-    "Alicante y alrededores, unos 25 km a la redonda.": ["Alicante und Umgebung, etwa 25 km im Umkreis.", "Alicante et ses environs, dans un rayon d’environ 25 km.", "Alicante and surroundings, within about 25 km."],
+    "Alicante y alrededores, hasta Elche.": ["Alicante und Umgebung, bis Elche.", "Alicante et ses environs, jusqu’à Elche.", "Alicante and surroundings, up to Elche."],
     "Mapa de la zona de servicio de Rames en Alicante": ["Karte des Einsatzgebiets von Rames in Alicante", "Carte de la zone d’intervention de Rames à Alicante", "Map of the Rames service area in Alicante"],
     'Pedir presupuesto': ['Angebot anfordern', 'Demander un devis', 'Get a quote'],
     'Cerrar': ['Schließen', 'Fermer', 'Close'],
