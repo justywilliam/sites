@@ -278,6 +278,13 @@ nav a,.logo small{white-space:nowrap}
 .form input:focus,.form select:focus{outline:2px solid #e6b422;border-color:transparent}
 .form .btn{justify-content:center}
 @media(max-width:900px){.cont{grid-template-columns:minmax(0,1fr)}}
+.zona{margin-top:44px}
+.zona h3{font-size:24px;color:#f5f1e8}
+.zona p{color:#cfc8b8;margin:6px 0 16px}
+#mapa{height:380px;border-radius:20px;overflow:hidden;border:1px solid #2c2a25;background:#1b1b1b;z-index:0}
+@media(max-width:700px){#mapa{height:300px}.zona{margin-top:32px}}
+.pueblo{background:#0b0b0b;color:#f5f1e8;border:1px solid #e6b422;border-radius:999px;padding:3px 10px;font:600 12px Geist,system-ui,sans-serif;box-shadow:none}
+.pueblo::before{display:none}
 </style>
 <section id="contacto">
 <div class="wrap cont">
@@ -298,6 +305,11 @@ nav a,.logo small{white-space:nowrap}
 <label>Zona<input id="f-zona" placeholder="Ej.: Alicante centro"></label>
 <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
 </form>
+</div>
+<div class="wrap zona">
+<h3>Trabajamos en toda esta zona</h3>
+<p>Alicante y alrededores, unos 25 km a la redonda.</p>
+<div id="mapa" role="region" aria-label="Mapa de la zona de servicio de Rames en Alicante"></div>
 </div>
 </section>
 <style>
@@ -426,5 +438,21 @@ window.open(wa(t), '_blank', 'noopener');
 }
 </script>
 <script src="i18n.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+// Mapa de la zona de servicio (sin dirección física)
+const el = document.getElementById('mapa');
+if (el && window.L) {
+const m = L.map(el, { scrollWheelZoom: false, zoomControl: true }).setView([38.36, -0.53], 10);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 18, subdomains: 'abcd', attribution: '&copy; OpenStreetMap &copy; CARTO' }).addTo(m);
+L.circle([38.37, -0.53], { radius: 25000, color: '#c9971a', weight: 2, fillColor: '#e6b422', fillOpacity: .15 }).addTo(m);
+[['Alicante',38.3452,-0.4810],['San Vicente del Raspeig',38.3964,-0.5255],['San Juan',38.4014,-0.4366],['El Campello',38.4286,-0.3972],['Mutxamel',38.4141,-0.4459],['Elche',38.2669,-0.6984]].forEach(p => {
+L.circleMarker([p[1], p[2]], { radius: 6, color: '#0b0b0b', weight: 2, fillColor: '#e6b422', fillOpacity: 1 }).addTo(m).bindTooltip(p[0], { permanent: true, direction: 'top', offset: [0, -6], className: 'pueblo' });
+});
+}
+}
+</script>
 </body>
 </html>
