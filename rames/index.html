@@ -8,7 +8,7 @@
 <link rel="icon" href="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
 <link rel="canonical" href="https://justywilliam.github.io/sites/rames/">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="Rames · Pintores y Reformas en Alicante">
@@ -23,8 +23,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Headland+One&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <script>try{var t=localStorage.getItem('rames-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--bg:#0b0b0b;--bg2:#151515;--card:#1b1b1b;--ink:#f5f1e8;--muted:#b9b2a3;--line:#2c2a25;--gold:#e6b422;--gold2:#c9971a;--wa:#25d366}
-:root[data-theme=light]{--bg:#ffffff;--bg2:#f6f3ec;--card:#ffffff;--ink:#141414;--muted:#5e5a52;--line:#e7e1d4;--gold:#c9971a;--gold2:#a87b10}
+:root{--bg:#ffffff;--bg2:#f6f3ec;--card:#ffffff;--ink:#141414;--muted:#5e5a52;--line:#e7e1d4;--gold:#c9971a;--gold2:#a87b10;--wa:#25d366}
+:root[data-theme=dark]{--bg:#0b0b0b;--bg2:#151515;--card:#1b1b1b;--ink:#f5f1e8;--muted:#b9b2a3;--line:#2c2a25;--gold:#e6b422;--gold2:#c9971a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Geist',system-ui,sans-serif;overflow-x:clip;transition:background .3s,color .3s}
@@ -59,8 +59,8 @@ nav a:hover{color:var(--gold)}
 .tema{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
 .tema svg{width:20px;height:20px}
 .tema .sol{display:none}
-:root[data-theme=light] .tema .sol{display:block}
-:root[data-theme=light] .tema .luna{display:none}
+:root[data-theme=dark] .tema .sol{display:block}
+:root[data-theme=dark] .tema .luna{display:none}
 .bar .btn-wa{padding:10px 16px;min-height:44px;font-size:15px}
 @media(max-width:1080px){nav{display:none}}
 nav a,.logo small{white-space:nowrap}
@@ -410,7 +410,7 @@ setTimeout(() => requestAnimationFrame(anim), 700);
 // Fondo negro / blanco
 document.getElementById('tema').addEventListener('click', () => {
 const root = document.documentElement;
-const nuevo = root.dataset.theme === 'light' ? 'dark' : 'light';
+const nuevo = root.dataset.theme === 'dark' ? 'light' : 'dark';
 root.dataset.theme = nuevo;
 try { localStorage.setItem('rames-tema', nuevo); } catch (e) {}
 });
