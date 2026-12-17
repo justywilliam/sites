@@ -217,20 +217,27 @@ nav a,.logo small{white-space:nowrap}
 </section>
 <style>
 #pasos{background:var(--bg2)}
-.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pasos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.paso{padding:22px!important}
+.paso h3{font-size:20px!important}
+.paso p{font-size:15px}
+@media(max-width:1100px){.pasos{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .paso{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
 .paso .n{width:44px;height:44px;border-radius:50%;background:var(--gold);color:#111;display:grid;place-items:center;font:700 20px 'Headland One',Georgia,serif;margin-bottom:16px}
 .paso h3{font-size:22px}
 .paso p{color:var(--muted);margin:8px 0 0}
-@media(max-width:800px){.pasos{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.pasos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pasos{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="pasos">
 <div class="wrap">
-<div class="head"><div><span class="tag">Así de fácil</span><h2>Tu reforma en 3 pasos</h2></div></div>
+<div class="head"><div><span class="tag">Así de fácil</span><h2>Tu reforma en 5 pasos</h2></div></div>
 <div class="pasos">
 <div class="paso"><div class="n">1</div><h3>Escríbenos o llámanos</h3><p>Por WhatsApp o por teléfono, como prefieras. Mándanos unas fotos y te respondemos rápido.</p></div>
-<div class="paso"><div class="n">2</div><h3>Presupuesto profesional gratis</h3><p>Vamos a verlo y te damos un precio cerrado por escrito. Lo que acordamos es lo que pagas.</p></div>
-<div class="paso"><div class="n">3</div><h3>Disfruta tu casa nueva</h3><p>Cumplimos la fecha, protegemos tus muebles y lo dejamos todo limpio.</p></div>
+<div class="paso"><div class="n">2</div><h3>Visita gratuita</h3><p>Vamos a tu casa, medimos y te asesoramos sin compromiso.</p></div>
+<div class="paso"><div class="n">3</div><h3>Presupuesto cerrado</h3><p>Por escrito, con precio, materiales y fechas de inicio y fin.</p></div>
+<div class="paso"><div class="n">4</div><h3>Obra con seguimiento</h3><p>Un solo equipo, tu casa protegida y fotos del avance por WhatsApp.</p></div>
+<div class="paso"><div class="n">5</div><h3>Entrega revisada</h3><p>Revisamos todo contigo y te lo dejamos limpio y listo para disfrutar.</p></div>
 </div>
 <div class="cta" style="margin-top:30px"><a class="btn btn-wa wa" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Empezar por WhatsApp</a><a class="btn btn-line" href="tel:+34643825179"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Llamar ahora</a></div>
 </div>
