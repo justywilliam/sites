@@ -133,6 +133,28 @@
     "Trabajamos en toda esta zona": ["Wir arbeiten im gesamten Gebiet", "Nous intervenons dans toute cette zone", "We work across this whole area"],
     "Alicante y alrededores, hasta Elche.": ["Alicante und Umgebung, bis Elche.", "Alicante et ses environs, jusqu’à Elche.", "Alicante and surroundings, up to Elche."],
     "Mapa de la zona de servicio de Rames en Alicante": ["Karte des Einsatzgebiets von Rames in Alicante", "Carte de la zone d’intervention de Rames à Alicante", "Map of the Rames service area in Alicante"],
+    "Equipo": ["Team", "Équipe", "Team"],
+    "Equipo completo": ["Komplettes Team", "Équipe complète", "Full team"],
+    "Un solo equipo para toda tu reforma": ["Ein Team für Ihre gesamte Renovierung", "Une seule équipe pour toute votre rénovation", "One team for your whole renovation"],
+    "Pintores, albañiles, electricistas, fontaneros y especialistas en pladur y suelos trabajando juntos. No tienes que buscar ni coordinar a nadie más: nosotros nos encargamos de todo.": ["Maler, Maurer, Elektriker, Installateure sowie Trockenbau- und Bodenspezialisten arbeiten zusammen. Sie müssen niemanden sonst suchen oder koordinieren: Wir kümmern uns um alles.", "Peintres, maçons, électriciens, plombiers et spécialistes du placo et des sols travaillent ensemble. Vous n’avez personne d’autre à chercher ni à coordonner : nous nous occupons de tout.", "Painters, builders, electricians, plumbers and drywall and flooring specialists working together. You don’t need to find or coordinate anyone else: we take care of everything."],
+    "Pintores": ["Maler", "Peintres", "Painters"],
+    "Albañiles": ["Maurer", "Maçons", "Builders"],
+    "Electricistas": ["Elektriker", "Électriciens", "Electricians"],
+    "Fontaneros": ["Installateure", "Plombiers", "Plumbers"],
+    "Pladur": ["Trockenbau", "Placo", "Drywall"],
+    "Suelos y alicatados": ["Böden und Fliesen", "Sols et carrelage", "Floors and tiling"],
+    "de nuestros clientes nos recomiendan": ["unserer Kunden empfehlen uns", "de nos clients nous recommandent", "of our clients recommend us"],
+    "años de experiencia y profesionalidad": ["Jahre Erfahrung und Professionalität", "ans d’expérience et de professionnalisme", "years of experience and professionalism"],
+    "¿Hablamos de tu proyecto?": ["Sprechen wir über Ihr Projekt?", "On parle de votre projet ?", "Shall we talk about your project?"],
+    "Reforma integral de piso o casa": ["Komplettsanierung von Wohnung oder Haus", "Rénovation complète d’appartement ou de maison", "Full flat or house renovation"],
+    "Pladur y falsos techos": ["Trockenbau und abgehängte Decken", "Placo et faux plafonds", "Drywall and false ceilings"],
+    "Electricidad": ["Elektrik", "Électricité", "Electrical work"],
+    "Fontanería": ["Sanitär", "Plomberie", "Plumbing"],
+    "Email (opcional)": ["E-Mail (optional)", "E-mail (facultatif)", "Email (optional)"],
+    "tu@email.com": ["ihre@email.com", "votre@email.com", "you@email.com"],
+    "“Reformamos el piso entero en Alicante: cocina, dos baños, suelos, electricidad y pintura. Un solo equipo para todo y entregado en la fecha prometida. El cambio es increíble.”": ["„Wir haben die ganze Wohnung in Alicante renoviert: Küche, zwei Bäder, Böden, Elektrik und Anstrich. Ein Team für alles und pünktlich zum versprochenen Termin fertig. Die Veränderung ist unglaublich.“", "« Nous avons rénové tout l’appartement à Alicante : cuisine, deux salles de bain, sols, électricité et peinture. Une seule équipe pour tout et livré à la date promise. Le changement est incroyable. »", "“We renovated our whole flat in Alicante: kitchen, two bathrooms, floors, electrics and painting. One team for everything, finished on the promised date. The change is incredible.”"],
+    "“Compramos una casa antigua en Playa de San Juan y la dejaron como nueva de arriba abajo. Nos explicaron cada paso y el presupuesto no se movió ni un euro.”": ["„Wir haben ein altes Haus in Playa de San Juan gekauft und sie haben es von oben bis unten wie neu gemacht. Jeder Schritt wurde erklärt und das Budget hat sich um keinen Euro verändert.“", "« Nous avons acheté une vieille maison à Playa de San Juan et ils l’ont remise à neuf de fond en comble. Ils nous ont expliqué chaque étape et le devis n’a pas bougé d’un euro. »", "“We bought an old house in Playa de San Juan and they made it like new from top to bottom. They explained every step and the budget didn’t move a single euro.”"],
+    "Alicante centro": ["Alicante Zentrum", "Alicante centre", "Alicante centre"],
     'Pedir presupuesto': ['Angebot anfordern', 'Demander un devis', 'Get a quote'],
     'Cerrar': ['Schließen', 'Fermer', 'Close'],
     'Escribir por WhatsApp ': ['Per WhatsApp schreiben', 'Écrire sur WhatsApp', 'Message on WhatsApp']
@@ -242,7 +264,9 @@
     const sel = document.getElementById('f-serv');
     const s = sel.options[sel.selectedIndex].text;
     const z = document.getElementById('f-zona').value.trim();
-    window.open(wa(FORM[cur](n, s, z)), '_blank', 'noopener');
+    const em = (document.getElementById('f-mail') || { value: '' }).value.trim();
+    const ML = { es: ' Mi email: ', de: ' Meine E-Mail: ', fr: ' Mon e-mail : ', en: ' My email: ' };
+    window.open(wa(FORM[cur](n, s, z) + (em ? ML[cur] + em : '')), '_blank', 'noopener');
   }, true);
 
   // Idioma inicial: el elegido antes, o el del móvil/navegador, o español
