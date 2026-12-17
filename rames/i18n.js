@@ -171,7 +171,7 @@
   const IDX = { de: 0, fr: 1, en: 2 };
 
   const PAGE = {
-    es: ['Pintores y Reformas en Alicante | Rames · Presupuesto gratis'],
+    es: ['Rames · Pinturas y Reformas Profesionales en Alicante | Presupuesto gratis'],
     de: ['Maler und Renovierungen in Alicante | Rames'],
     fr: ['Peintres et rénovation à Alicante | Rames'],
     en: ['Painters and Renovations in Alicante | Rames']
