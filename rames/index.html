@@ -112,7 +112,9 @@ nav a,.logo small{white-space:nowrap}
 #inicio::before{content:"";position:absolute;inset:0;z-index:1;--tx:calc(max(20px, (100vw - 1200px) / 2 + 20px) + 460px);background:linear-gradient(90deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 94%,transparent) calc(var(--tx) - 170px),color-mix(in srgb,var(--bg) 55%,transparent) calc(var(--tx) + 10px),transparent calc(var(--tx) + 170px))}
 .hero-in{position:relative;z-index:2;min-height:min(720px,calc(100vh - 72px));display:flex;align-items:center}
 .hero-txt{max-width:460px;padding:56px 0}
-.hero-txt .sub{max-width:390px}
+.hero-txt .sub{max-width:390px;font-weight:600;opacity:1}
+.hero-txt .pros li{font-weight:600}
+.hero-txt .pros{opacity:1}
 @media(min-width:901px){.hero-txt .pros{flex-direction:column;gap:10px}}
 .hero-txt h1{font-size:clamp(42px,5.4vw,68px);font-family:'Playfair Display',Georgia,serif;font-weight:700;letter-spacing:-.01em;line-height:1.08}
 .hero-txt h1 em{font-style:normal;color:var(--gold);display:block}
