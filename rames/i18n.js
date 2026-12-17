@@ -128,7 +128,7 @@
     "¿Cuánto tarda una reforma?": ["Wie lange dauert eine Renovierung?", "Combien de temps dure une rénovation ?", "How long does a renovation take?"],
     "Depende del trabajo: pintar un piso suele llevar pocos días y un baño completo, alrededor de una semana. Te damos la fecha antes de empezar y la cumplimos.": ["Das hängt von der Arbeit ab: Eine Wohnung zu streichen dauert meist wenige Tage, ein komplettes Bad etwa eine Woche. Wir nennen Ihnen den Termin vorher und halten ihn ein.", "Cela dépend des travaux : peindre un appartement prend en général quelques jours, une salle de bain complète environ une semaine. Nous vous donnons la date avant de commencer et nous la respectons.", "It depends on the job: painting a flat usually takes a few days and a full bathroom about a week. We give you the date before we start and we keep it."],
     "¿Cómo os contacto?": ["Wie erreiche ich Sie?", "Comment vous contacter ?", "How do I contact you?"],
-    "Por WhatsApp o por teléfono al 643 825 179. Es la forma más rápida y práctica: nos mandas unas fotos y te respondemos enseguida.": ["Per WhatsApp oder telefonisch unter 643 825 179. Das ist der schnellste und praktischste Weg: Schicken Sie uns ein paar Fotos und wir antworten sofort.", "Sur WhatsApp ou par téléphone au 643 825 179. C’est le moyen le plus rapide et pratique : envoyez-nous quelques photos et nous répondons tout de suite.", "On WhatsApp or by phone on 643 825 179. It’s the fastest, most practical way: send us a few photos and we’ll reply right away."],
+    "Por WhatsApp o por teléfono al 666 942 603. Es la forma más rápida y práctica: nos mandas unas fotos y te respondemos enseguida.": ["Per WhatsApp oder telefonisch unter 666 942 603. Das ist der schnellste und praktischste Weg: Schicken Sie uns ein paar Fotos und wir antworten sofort.", "Sur WhatsApp ou par téléphone au 666 942 603. C’est le moyen le plus rapide et pratique : envoyez-nous quelques photos et nous répondons tout de suite.", "On WhatsApp or by phone on 666 942 603. It’s the fastest, most practical way: send us a few photos and we’ll reply right away."],
     "Creado por": ["Erstellt von", "Créé par", "Created by"],
     "Trabajamos en toda esta zona": ["Wir arbeiten im gesamten Gebiet", "Nous intervenons dans toute cette zone", "We work across this whole area"],
     "Alicante y alrededores, hasta Elche.": ["Alicante und Umgebung, bis Elche.", "Alicante et ses environs, jusqu’à Elche.", "Alicante and surroundings, up to Elche."],
@@ -190,7 +190,7 @@
     fr: (n, s, z) => 'Bonjour Rames' + (n ? ', je suis ' + n : '') + '. J’ai besoin de : ' + s + (z ? ' à ' + z : '') + '. Pouvez-vous me faire un devis ?',
     en: (n, s, z) => 'Hi Rames' + (n ? ', I’m ' + n : '') + '. I need: ' + s + (z ? ' in ' + z : '') + '. Could you give me a quote?'
   };
-  const TEL = '34643825179';
+  const TEL = '34666942603';
   const wa = t => 'https://wa.me/' + TEL + '?text=' + encodeURIComponent(t);
 
   // Guardar los textos originales en español
