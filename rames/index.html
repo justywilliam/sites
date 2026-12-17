@@ -103,9 +103,13 @@ nav a,.logo small{white-space:nowrap}
 <style>
 #inicio{padding:40px 0 52px}
 @media(max-width:700px){#inicio{padding:24px 0 36px}}
-.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(40px,6vw,64px)}
-.hero h1 em{font-style:normal;color:var(--gold)}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:stretch}
+.hero > div:first-child{display:flex;flex-direction:column;justify-content:center;padding:12px 0}
+.hero-img{border-radius:22px;overflow:hidden;min-height:460px;box-shadow:0 20px 60px rgba(0,0,0,.18)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:55% center}
+@media(max-width:900px){.hero-img{min-height:0;aspect-ratio:4/5}}
+.hero h1{font-size:clamp(40px,5.2vw,62px)}
+.hero h1 em{font-style:normal;color:var(--gold);display:block}
 .hero h1 .tag{font:600 15px/1.4 'Geist',system-ui,sans-serif}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .pros{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15px}
@@ -126,7 +130,7 @@ nav a,.logo small{white-space:nowrap}
 <li>Respuesta rápida por WhatsApp</li>
 </ul>
 </div>
-<div class="ba ba-hero ba-real" data-alt="Baño"></div>
+<div class="hero-img"><img src="https://images.unsplash.com/photo-1688646953306-5ec93eab8c06?auto=format&fit=crop&q=78&w=1100" srcset="https://images.unsplash.com/photo-1688646953306-5ec93eab8c06?auto=format&fit=crop&q=78&w=700 700w, https://images.unsplash.com/photo-1688646953306-5ec93eab8c06?auto=format&fit=crop&q=78&w=1100 1100w, https://images.unsplash.com/photo-1688646953306-5ec93eab8c06?auto=format&fit=crop&q=78&w=1600 1600w" sizes="(max-width:900px) 100vw, 55vw" alt="Salón, comedor y cocina de lujo reformados" fetchpriority="high"></div>
 </div>
 </section>
 <style>
