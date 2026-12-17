@@ -1,0 +1,5 @@
+[build]
+  publish = "rames"
+
+[images]
+  remote_images = ["https://images\\.unsplash\\.com/.*"]
