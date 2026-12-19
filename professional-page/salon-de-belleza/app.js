@@ -276,6 +276,12 @@ document.getElementById("form").addEventListener("submit", e => {
   });
 })();
 
+/* botón WhatsApp flotante: aparece a los 15 segundos */
+const waF=document.getElementById("waFloat");
+function waFloatLink(){ waF.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t("wa_hi"))}`; }
+waF.addEventListener("click", waFloatLink);
+setTimeout(()=>{ waFloatLink(); waF.classList.add("show"); }, 15000);
+
 /* idioma inicial */
 let saved = null;
 try{ saved = localStorage.getItem("salon-idioma"); }catch(e){}
