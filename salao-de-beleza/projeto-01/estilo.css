@@ -195,6 +195,7 @@ details p{color:var(--mute);font-size:15px;padding:0 50px 22px 0}
 input,select,textarea{width:100%;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:13px 15px;outline:none;transition:border .2s,box-shadow .2s}
 input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(185,151,98,.18)}
 textarea{resize:vertical}
+select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:40px;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%23171513' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 15px center}
 
 /* ===== pie ===== */
 .foot{background:var(--brown);color:rgba(247,244,239,.66);border-radius:40px 40px 0 0;padding:80px 0 30px;overflow:hidden}
@@ -255,7 +256,10 @@ textarea{resize:vertical}
   .cards{grid-template-columns:1fr}
   .card{height:440px}
   .feats{grid-template-columns:1fr}
-  .t-stack{margin-top:-60px}
+  .t-stack{margin-top:-18px}
+  .eyebrow{gap:10px;letter-spacing:1.6px}
+  .eyebrow::before,.eyebrow::after{width:18px}
+  .t-top{flex-direction:column-reverse;align-items:flex-start;gap:8px}
   .t-card{padding:26px 22px 20px}
   .t-card blockquote{font-size:24px}
   .g{width:230px}
