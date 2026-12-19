@@ -13,6 +13,7 @@ const INSTAGRAM = [];
 /* ---- TRADUCCIONES ---- */
 const T = {
   en:{
+    map_text:"Alicante and surroundings, up to Elche.",
     nav_home:"Home",nav_services:"Services",nav_about:"About",nav_gallery:"Gallery",book:"Book Appointment",
     hero_eyebrow:"Modern hair &amp; beauty studio",hero_title:"Crafted for confidence,<br><em>made to shine.</em>",
     hero_text:"Precision cuts, lived-in colour and restorative rituals for every hair type — in a calm studio where we listen first.",
@@ -60,6 +61,7 @@ const T = {
     wa_hi:"Hello! I'd like to book an appointment.",wa_name:"Name",wa_phone:"Phone",wa_service:"Service",wa_msg:"Message"
   },
   fr:{
+    map_text:"Alicante et ses environs, jusqu’à Elche.",
     nav_home:"Accueil",nav_services:"Services",nav_about:"À propos",nav_gallery:"Galerie",book:"Prendre rendez-vous",
     hero_eyebrow:"Studio moderne de coiffure et beauté",hero_title:"Pensé pour votre confiance,<br><em>fait pour briller.</em>",
     hero_text:"Coupes précises, couleur naturelle et rituels réparateurs pour tous les types de cheveux, dans un studio calme où l’on vous écoute d’abord.",
@@ -107,6 +109,7 @@ const T = {
     wa_hi:"Bonjour ! Je voudrais prendre rendez-vous.",wa_name:"Nom",wa_phone:"Téléphone",wa_service:"Service",wa_msg:"Message"
   },
   pt:{
+    map_text:"Alicante e arredores, até Elche.",
     nav_home:"Início",nav_services:"Serviços",nav_about:"Sobre",nav_gallery:"Galeria",book:"Agendar horário",
     hero_eyebrow:"Estúdio moderno de cabelo e beleza",hero_title:"Feito para sua confiança,<br><em>criado para brilhar.</em>",
     hero_text:"Cortes precisos, cor natural e rituais reparadores para todo tipo de cabelo, em um estúdio tranquilo onde primeiro ouvimos você.",
@@ -259,6 +262,19 @@ document.getElementById("form").addEventListener("submit", e => {
   ].filter((x, i) => x !== "" || i === 1);
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank");
 });
+
+/* mapa de la zona (Alicante hasta Elche) */
+(function(){
+  const el=document.getElementById("mapa");
+  if(!el||!window.L)return;
+  const m=L.map(el,{scrollWheelZoom:false,zoomControl:true}).setView([38.36,-0.53],10);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"&copy; OpenStreetMap"}).addTo(m);
+  L.circle([38.36,-0.54],{radius:19500,color:"#6B4F32",weight:2,fillColor:"#B99762",fillOpacity:.18}).addTo(m);
+  [["Alicante",38.3452,-0.4810,"bottom"],["San Vicente del Raspeig",38.3964,-0.5255,"left"],["San Juan",38.4014,-0.4366,"bottom"],["El Campello",38.4286,-0.3972,"right"],["Mutxamel",38.4141,-0.4459,"top"],["Elche",38.2669,-0.6984,"left"]].forEach(p=>{
+    const off={top:[0,-6],bottom:[0,6],left:[-6,0],right:[6,0]}[p[3]];
+    L.circleMarker([p[1],p[2]],{radius:6,color:"#fff",weight:2,fillColor:"#6B4F32",fillOpacity:1}).addTo(m).bindTooltip(p[0],{permanent:true,direction:p[3],offset:off,className:"pueblo"});
+  });
+})();
 
 /* idioma inicial */
 let saved = null;

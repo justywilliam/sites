@@ -1,2 +1,3 @@
 /rames/*  /professional-page/rames-reformas/:splat  301
-/salao-de-beleza/projeto-01/*  /professional-page/salao-de-beleza/:splat  301
+/salao-de-beleza/projeto-01/*  /professional-page/salon-de-belleza/:splat  301
+/professional-page/salao-de-beleza/*  /professional-page/salon-de-belleza/:splat  301
