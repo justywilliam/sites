@@ -210,6 +210,17 @@ const io = new IntersectionObserver(es => es.forEach(e => {
 }), {threshold: .15});
 document.querySelectorAll(".reveal,.zoom-in").forEach(el => io.observe(el));
 
+/* hero: carrusel de fotos con zoom suave */
+(function(){
+  const slides=[...document.querySelectorAll("#heroSlides .slide")];
+  const dots=document.getElementById("heroDots");
+  let i=0, timer;
+  slides.forEach((_,k)=>{const b=document.createElement("button");b.setAttribute("aria-label","Foto "+(k+1));b.onclick=()=>{go(k);restart();};dots.appendChild(b);});
+  function go(k){slides[i].classList.remove("on");dots.children[i].classList.remove("on");i=(k+slides.length)%slides.length;slides[i].classList.add("on");dots.children[i].classList.add("on");}
+  function restart(){clearInterval(timer);timer=setInterval(()=>go(i+1),5000);}
+  dots.children[0].classList.add("on");restart();
+})();
+
 /* galería infinita: duplicar fotos */
 const track = document.getElementById("track");
 track.innerHTML += track.innerHTML;

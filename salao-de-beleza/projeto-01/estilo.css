@@ -75,7 +75,12 @@ h1 em,h2 em{font-style:italic;color:var(--brown)}
 .hero .lead{max-width:500px;font-size:17px}
 .hero-media{position:relative;margin-top:50px;max-width:1150px}
 .hero-img{border-radius:240px 240px 36px 36px;overflow:hidden;height:540px;margin:0 60px;box-shadow:0 30px 60px rgba(60,40,20,.12)}
-.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img{position:relative}
+.hero-img .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity 1.4s ease,transform 7s linear}
+.hero-img .slide.on{opacity:1;transform:scale(1)}
+.dots{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
+.dots button{width:8px;height:8px;border-radius:999px;border:0;background:rgba(255,255,255,.55);cursor:pointer;padding:0;transition:width .4s,background .4s}
+.dots button.on{width:26px;background:#fff}
 .hero-card{position:absolute;left:40px;bottom:-30px;width:200px;height:236px;border:6px solid #fff;border-radius:24px;overflow:hidden;transform:rotate(-6deg);box-shadow:0 20px 40px rgba(40,25,10,.22)}
 .hero-card img{width:100%;height:100%;object-fit:cover}
 .hero-stat{position:absolute;right:40px;bottom:-10px;display:flex;align-items:center;gap:14px;background:rgba(251,249,246,.85);backdrop-filter:blur(14px);border-radius:24px;padding:16px 26px 16px 16px;transform:rotate(4deg);box-shadow:0 20px 40px rgba(40,25,10,.15)}
